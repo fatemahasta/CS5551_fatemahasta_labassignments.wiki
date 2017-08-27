@@ -1,4 +1,4 @@
-**LAB ASSIGNMENT 1**
+****LAB ASSIGNMENT 1****
 
 * Hospital Management system is a system that helps managing the functioning of the hospital through different classes like Doctor, Patient, Ward, Hospital etc. This system is made in Creatly software. There are two classes Doctor and Patient generalized to the class Person i.e. a Doctor and a Patient is also a Person. Also a Person could be associated with different Hospitals and a Hospital could employ multiple Persons. A Ward is a part of the hospital where patients are admitted. Either zero or more Patients can be admitted into the Ward for their care to be taken. All doctors are divided into Teams. Teams are basically the different Departments in the Hospital like Orthopedics and Pediatrics. Each team is managed by a Consultant Doctor or an Attending Physician.   
    
