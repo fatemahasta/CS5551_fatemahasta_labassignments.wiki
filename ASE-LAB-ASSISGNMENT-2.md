@@ -1,1 +1,1 @@
-![rferf](C:\Users\user-pc\Desktop\UMKC\ASE\LABS\LAB2\LoginPage.png)![Wireframe for Home Page](C:\Users\user-pc\Desktop\UMKC\ASE\LABS\LAB2\HomePage.png)
+![Wireframe for Home Page](D:\ASE_PROJ\CS5551_fatemahasta_labassignments\Home Page.png)
