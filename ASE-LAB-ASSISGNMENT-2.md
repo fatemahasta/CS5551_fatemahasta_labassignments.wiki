@@ -1,1 +1,1 @@
-![Wireframe for Home Page](C:\Users\user-pc\Desktop\UMKC\ASE\LABS\LAB2\Home Page.png)
+![Wireframe for Home Page](C:\Users\user-pc\Desktop\UMKC\ASE\LABS\LAB2\HomePage.png)
