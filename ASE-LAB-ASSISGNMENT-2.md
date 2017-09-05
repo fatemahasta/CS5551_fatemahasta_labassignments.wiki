@@ -1,1 +1,1 @@
-![Wireframe for Home Page](D:\ASE_PROJ\CS5551_fatemahasta_labassignments\Home Page.png)
+![Homepage](CS5551_fatemahasta_labassignments/LAB2/Home Page.png)
