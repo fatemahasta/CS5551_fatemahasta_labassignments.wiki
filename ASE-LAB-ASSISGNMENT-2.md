@@ -12,6 +12,6 @@ https://developers.google.com/maps/documentation/javascript/examples/places-plac
 
 https://developers.google.com/maps/documentation/javascript/examples/layer-traffic
 
-**Wireframes:**    
+**Wireframes:**      
 Wireframe for Login Page  
 ![Wireframe for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Login%20Page1.png)
