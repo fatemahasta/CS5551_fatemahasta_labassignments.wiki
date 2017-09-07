@@ -50,9 +50,7 @@ Web Application for Local Storage of user details
 ![Application for Home Page]
 ![Local storage of user details](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Local%20Storage%20of%20user%20details.png)
 
-Web Application displaying JSLint output   
-(https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%201.png)
-
-(https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%202.png)
-
-(https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%203.png)
+Web Application displaying JSLint output
+![JSLint](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%201.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%202.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%203.png)
