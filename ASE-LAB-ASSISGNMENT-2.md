@@ -29,3 +29,28 @@ Wireframe for Main Page
 **Web Applications:**    
 Web Application for Login Page   
 ![Application for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Login.png)
+
+Web Application for Register Page   
+![Application for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Register.png)
+
+Web Application for Home Page   
+![Application for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Home.png)
+
+Web Application for Main Page   
+![Application for Main Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Main%20page1.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Main%20page2.png)
+
+Web Application for Successful login by the user   
+![Application for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Successful%20Login.png)
+
+Web Application for Failed login by the user   
+![Application for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Login%20Failed.png)
+
+Web Application for Local Storage of user details   
+![Application for Home Page]
+![Local storage of user details](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Local%20Storage%20of%20user%20details.png)
+
+Web Application displaying JSLint output   
+![Application for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%201.png)
+(https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%202.png)
+(https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%203.png)
