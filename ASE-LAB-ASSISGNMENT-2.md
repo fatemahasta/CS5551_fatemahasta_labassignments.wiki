@@ -13,5 +13,4 @@ https://developers.google.com/maps/documentation/javascript/examples/places-plac
 https://developers.google.com/maps/documentation/javascript/examples/layer-traffic
 
 **Wireframes:**
-![Wireframe for Login Page]
-(https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Login%20Page1.png)
+![Wireframe for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Login%20Page1.png)
