@@ -8,7 +8,8 @@ The Summary of the Lab Assignment 2 is:
 4)Show traffic condition and information in a particular area searched by the user. The search should be autocomplete.
 
 I have used Google Maps API i.e.Place ID Geocoder and Traffic Layer as it is  more easier to understand and code it.
-https://developers.google.com/maps/documentation/javascript/examples/places-placeid-geocoder  
+https://developers.google.com/maps/documentation/javascript/examples/places-placeid-geocoder
+
 https://developers.google.com/maps/documentation/javascript/examples/layer-traffic
 
 **Wireframes:**
