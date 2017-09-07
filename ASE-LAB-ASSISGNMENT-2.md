@@ -37,9 +37,8 @@ Web Application for Home Page
 ![Application for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Home.png)
 
 Web Application for Main Page   
-![Application for Main Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Main%20page1.png)
-
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Main%20page2.png)
+![Application for Main Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Main%20Page1.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Main%20Page2.png)
 
 Web Application for Successful login by the user   
 ![Application for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Successful%20Login.png)
