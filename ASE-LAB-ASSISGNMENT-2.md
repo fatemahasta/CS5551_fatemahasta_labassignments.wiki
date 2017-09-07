@@ -36,7 +36,7 @@ Web Application for Register Page: Here the user will register himself if he alr
 ![Application for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Register.png)
 
 Web Application for Home Page: Once the user login's into his account he will be redirected to the home page where the traffic map of a particular city is displayed.  
-![Application for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Home.png)
+![Homepage](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Home%20Page.png)
 
 Web Application for Main Page: The main page displays the various audio and video elements as well as the progress and meter bar.  
 ![Application for Main Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Main%20Page1.png)
