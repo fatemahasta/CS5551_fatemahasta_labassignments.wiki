@@ -38,6 +38,7 @@ Web Application for Home Page
 
 Web Application for Main Page   
 ![Application for Main Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Main%20page1.png)
+
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Main%20page2.png)
 
 Web Application for Successful login by the user   
@@ -51,6 +52,8 @@ Web Application for Local Storage of user details
 ![Local storage of user details](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Local%20Storage%20of%20user%20details.png)
 
 Web Application displaying JSLint output   
-![Application for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%201.png)
+(https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%201.png)
+
 (https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%202.png)
+
 (https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%203.png)
