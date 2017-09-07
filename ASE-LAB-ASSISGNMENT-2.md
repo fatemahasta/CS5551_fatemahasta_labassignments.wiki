@@ -18,6 +18,7 @@ Wireframe for Login Page
 
 Wireframe for Register Page  
 ![Wireframe for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Register%20Page1.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Register%20Page2.png)
 
 Wireframe for Home Page  
 ![Wireframe for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Home%20Page.png)
