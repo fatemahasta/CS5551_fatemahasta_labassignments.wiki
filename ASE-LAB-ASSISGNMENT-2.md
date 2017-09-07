@@ -16,8 +16,4 @@ https://developers.google.com/maps/documentation/javascript/examples/layer-traff
 
 Wireframe for Login Page:
 
-
-![wireframe ](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Login Page1.png)
-
-
-
+![gvdhhbje](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Login Page1.png)
