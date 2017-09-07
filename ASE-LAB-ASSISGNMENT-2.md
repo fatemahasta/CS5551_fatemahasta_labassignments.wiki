@@ -12,6 +12,8 @@ https://developers.google.com/maps/documentation/javascript/examples/places-plac
 
 https://developers.google.com/maps/documentation/javascript/examples/layer-traffic
 
+Please use Firefox to run the pages as sometimes chrome doesnt work well with the application.
+
 **Wireframes:**      
 Wireframe for Login Page  
 ![Wireframe for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Login%20Page1.png)
@@ -27,7 +29,7 @@ Wireframe for Main Page
 ![Wireframe for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Main%20Page.png)
 
 **Web Applications:**    
-Web Application for Login Page   
+Web Application for Login Page: Here the user will enter his username and password and then login if he is an existing user.  
 ![Application for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Login.png)
 
 Web Application for Register Page   
