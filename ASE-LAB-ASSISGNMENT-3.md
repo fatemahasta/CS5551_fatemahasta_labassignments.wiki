@@ -37,7 +37,7 @@ Web Application for Home Page: Once the user login's into his account(either usi
 
 Web Application for Login Using Facebook: Here the user will login using facebook. He will enter his username/Phone number and password and then login if he is an existing user or create an account on Facebook if he doesn't have one.  
 ![Application for Facebook Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/FacebookLogin1.png)
-(https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/FacebookLogin2.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/FacebookLogin2.png)
 
 Web Application for Successful login by the user: If the user enters the correct credentials, he will login successfully.
 ![Application for successful login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Successful%20Login.png)
