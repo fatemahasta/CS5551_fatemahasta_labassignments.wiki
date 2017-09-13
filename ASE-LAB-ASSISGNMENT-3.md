@@ -19,11 +19,12 @@ Wireframe for Login Page
 ![Wireframe for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/Login%20Page.png)
 
 Wireframe for Register Page  
-![Wireframe for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Register%20Page1.png)
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Register%20Page2.png)
+![Wireframe for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/Register%20Page1.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/Register%20Page2.png)
 
 Wireframe for Home Page  
-
+![Wireframe for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/Register%20Page%201.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/Register%20Page%202.png)
 
 
 **Web Applications:**    
@@ -35,20 +36,19 @@ Web Application for Register Page: Here the user will register himself if he alr
 
 Web Application for Home Page: Once the user login's into his account(either using username-passord or FACEBOOK or GOOGLE+, he will be redirected to the home page where the Youtube videos will be displayed along with the translated search keyword from English to Arabic.  
 
-Web Application for Login Using Facebook: Here the user will login using facebook. He will enter his username/Phone number and password and then login if he is an existing user or create an account on Facebook if he doesn't have one.  
+Web Application for Login Using Facebook: Here the user will login using Facebook. He will enter his username/Phone number and password and then login if he is an existing user or create an account on Facebook if he doesn't have one.  
 ![Application for Facebook Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/FacebookLogin1.png)
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/FacebookLogin2.png)
 
+Web Application for Login Using Google+: Here the user will login using Google. He will first choose from existing accounts if he has one else he will create one. He will enter his username and password and then login.  
+![Application for Google Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/GoogleLogin1.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/GoogleLogin2.png)
+
 Web Application for Successful login by the user: If the user enters the correct credentials, he will login successfully.
-![Application for successful login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Successful%20Login.png)
+![Application for successful login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/SuccessfulLogin.png)
 
 Web Application for Failed login by the user: If the user does not enters the correct credentials, he will be redirected to the login page.
-![Application for unsuccessful login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Login%20Failed.png)
+![Application for unsuccessful login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/FailedLogin.png)
 
 Web Application for Local Storage of user details: This stores the user's name and password in the local storage of the browser.   
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Local%20Storage%20of%20user%20details.png)
-
-Web Application displaying JSLint output  
-![JSLint](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%201.png)
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%202.png)
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/JSLint%203.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/LocalStorage.png)
