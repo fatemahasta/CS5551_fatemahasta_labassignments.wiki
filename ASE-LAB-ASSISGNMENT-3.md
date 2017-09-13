@@ -16,7 +16,7 @@ Please use Firefox to run the pages as sometimes chrome doesnt work well with th
 
 **Wireframes:**      
 Wireframe for Login Page  
-![Wireframe for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/DOCUMENTATION/Login%20Page.png)
+![Wireframe for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/Login%20Page.png)
 
 Wireframe for Register Page  
 ![Wireframe for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Register%20Page1.png)
