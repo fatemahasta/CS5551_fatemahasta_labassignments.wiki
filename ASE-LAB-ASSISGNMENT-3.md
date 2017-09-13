@@ -8,7 +8,7 @@ The Summary of the Lab Assignment 3 is:
 4)Display top trending Youtube videos depending on the keyword or text searched by the user. 
 
 I have used Youtube Data Api to display the corresponding youtube videos.
-https://developers.google.com/youtube/v3/docs/videos/list 
+https://developers.google.com/youtube/v3/docs/videos/list   
 I have used Yandex Translate Api to translate the keyword searched by the user from English to Arabic  
 https://tech.yandex.com/translate/doc/dg/concepts/About-docpage/
 
