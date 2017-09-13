@@ -12,6 +12,8 @@ https://developers.google.com/youtube/v3/docs/videos/list
 I have used Yandex Translate Api to translate the keyword searched by the user from English to Arabic  
 https://tech.yandex.com/translate/doc/dg/concepts/About-docpage/
 
+I have used Angular JS Mashup to display the Youtube Videos and Translate the searched keyword.
+
 Please use Firefox to run the pages as sometimes chrome doesnt work well with the application.
 
 **Wireframes:**      
