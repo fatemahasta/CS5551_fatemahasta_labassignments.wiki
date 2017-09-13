@@ -5,7 +5,7 @@ The Summary of the Lab Assignment 3 is:
 1)Create Login, Register and Home application pages. Create login with any social media network(Eg. Facebook and Google+)  
 2)Create Wireframe for all the pages.  
 3)Store user credentials using local storage.  
-4)Display Youtube videos depending on the keyword or text searched by the user. 
+4)Display top trending Youtube videos depending on the keyword or text searched by the user. 
 
 I have used Youtube Data Api to display the corresponding youtube videos.
 https://developers.google.com/youtube/v3/docs/videos/list 
