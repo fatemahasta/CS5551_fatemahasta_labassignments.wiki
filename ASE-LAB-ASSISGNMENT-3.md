@@ -3,7 +3,7 @@ Class id: 16
 
 The Summary of the Lab Assignment 3 is:  
 1)Create Login, Register and Home application pages. Create login with any social media network(Eg. Facebook and Google+)  
-2)Create Wireframe for all the pages.
+2)Create Wireframe for all the pages.  
 3)Store user credentials using local storage.  
 4)Display Youtube videos depending on the keyword or text searched by the user. 
 
