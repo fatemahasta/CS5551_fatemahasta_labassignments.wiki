@@ -1,25 +1,22 @@
 Name: Fatema Hasta  
 Class id: 16  
 
-The Summary of the Lab Assignment 2 is:  
-1)Create Login, Register, Home and Main application pages.  
-2)Create Wireframe for all the pages.  
+The Summary of the Lab Assignment 3 is:  
+1)Create Login, Register and Home application pages. Create login with any social media network(Eg. Facebook and Google+)  
+2)Create Wireframe for all the pages.
 3)Store user credentials using local storage.  
-4)Show traffic condition and information in a particular area searched by the user. The search should be autocomplete.  
+4)Display Youtube videos depending on the keyword or text searched by the user. 
 
-I have used Google Maps API i.e.Place ID Geocoder and Traffic Layer as it is  more easier to understand and code it.
-I have also used the Mapquest Traffic Api.  
-https://developers.google.com/maps/documentation/javascript/examples/places-placeid-geocoder  
-
-https://developers.google.com/maps/documentation/javascript/examples/layer-traffic
-
-https://developer.mapquest.com/documentation/traffic-api/	
+I have used Youtube Data Api to display the corresponding youtube videos.
+https://developers.google.com/youtube/v3/docs/videos/list 
+I have used Yandex Translate Api to translate the keyword searched by the user from English to Arabic  
+https://tech.yandex.com/translate/doc/dg/concepts/About-docpage/
 
 Please use Firefox to run the pages as sometimes chrome doesnt work well with the application.
 
 **Wireframes:**      
 Wireframe for Login Page  
-![Wireframe for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Login%20Page1.png)
+![Wireframe for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/DOCUMENTATION/Login%20Page.png)
 
 Wireframe for Register Page  
 ![Wireframe for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/Register%20Page1.png)
