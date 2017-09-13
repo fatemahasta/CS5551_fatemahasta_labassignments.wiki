@@ -28,7 +28,7 @@ Wireframe for Home Page
 
 **Web Applications:**    
 Web Application for Login Page: Here the user will enter his username and password and then login if he is an existing user.  
-![Application for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Login.png)
+![Application for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/AppLoginPage.png)
 
 Web Application for Register Page: Here the user will register himself if he already doesn't have an existing account. He enters different fields like name, email id etc and then sets a username and password for his account.  
 ![Application for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB2/DOCUMENTATION/App%20Register.png)
