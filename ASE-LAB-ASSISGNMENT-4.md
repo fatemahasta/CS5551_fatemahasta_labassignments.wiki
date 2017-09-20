@@ -6,7 +6,7 @@ The Summary of the Lab Assignment 4 is:
 2)Create Wireframe for all the pages.  
 3)Using any api display information in the home page. 
 
-I have used Google's Knowledge Graph Search API to display the list of all entities as matched and specified in the search key by the user.
+I have used Google's Knowledge Graph Search API to display the list of all entities as matched and specified in the search key by the user.   
 https://developers.google.com/knowledge-graph/   
 
 To develop asynchronous communication between client and server and to exchange the data between client and Google's Graph Search API, I have used OkHttp library.   
@@ -19,20 +19,25 @@ Wireframe for Login Page
 ![Wireframe for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/LoginPage.png)
 
 Wireframe for Register Page  
-![Wireframe for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/Register%20Page1.png)
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/Register%20Page2.png)
+![Wireframe for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/RegisterPage.png)
 
-Wireframe for Home Page  
-![Wireframe for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/HomePage1.png)
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/HomePage2.png)
+Wireframe for Home Page(Knowledge Search)  
+![Wireframe for Home Page(Knowledge Search](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/KnowledgeSearchPage.png)
 
 
 **Web Applications:**    
 Web Application for Login Page: Here the user will enter his username and password and then login if he is an existing user.  
 ![Application for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/AppLoginPage.png)
 
-Web Application for Register Page: Here the user will register himself if he already doesn't have an existing account. He enters different fields like name, email id etc and then sets a username and password for his account.  
-![Application for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/AppRegisterPage.png)
+Web Application for Register Page: Here the user will register himself if he already doesn't have an existing account. He enters different fields like name, email id etc and then sets a username and password for his account.    
+I have kept a minimum length for password which is 8 characters. If the length is less than 8 characters, it will display a message to the user to enter a password of minimum 8 characters.   
+There is also a feature to check for valid email address entry. If the user enters and invalid email address, it will prompt the user to enter a valid email address.
+![Application for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/AppRegisterPage.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/AppRegisterPage1.png)
+
+![Password Length Verification](![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/PasswordLengthVerification.png))
+
+![Email Address Verification](![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/EmailAddressVerification.png))
 
 Web Application for Home Page: Once the user login's into his account(either using username-passord or FACEBOOK or GOOGLE+, he will be redirected to the home page where 10 most trending Youtube videos will be displayed of the searched keyword entered by the user along with the translated search keyword from English to Arabic. A feature to play the video is also provided. Once you click the button 'Play Video', the user will be able to play the corresponding video.
 ![Wireframe for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/AppHomePage1.png)
