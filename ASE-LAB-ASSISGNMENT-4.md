@@ -41,27 +41,22 @@ There is also a feature to check for valid email address entry. If the user ente
 
 ![Email Address Verification](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/EmailAddressVerification.png))
 
-Web Application for Home Page: Once the user login's into his account(either using username-passord or FACEBOOK or GOOGLE+, he will be redirected to the home page where 10 most trending Youtube videos will be displayed of the searched keyword entered by the user along with the translated search keyword from English to Arabic. A feature to play the video is also provided. Once you click the button 'Play Video', the user will be able to play the corresponding video.
-![Wireframe for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/AppHomePage1.png)
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/AppHomePage2.png)
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/AppHomePage3.png)
+![Login after registering](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/AppLoginPageAfterRegistering.png))
 
-Web Application for Login Using Facebook: Here the user will login using Facebook. He will enter his username/Phone number and password and then login if he is an existing user or create an account on Facebook if he doesn't have one.  
-![Application for Facebook Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/FacebookLogin1.png)
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/FacebookLogin2.png)
+Web Application for Login Using Google+:   
+Here the user will login using Google. He will first choose from existing accounts if he has one else he will create one. He will enter his username and password and then login.  
+![Application for Google Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/GoogleSignIn1.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/GoogleSignIn2.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/GoogleSignIn3.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/GoogleSignIn4.png)   
 
-Web Application for Login Using Google+: Here the user will login using Google. He will first choose from existing accounts if he has one else he will create one. He will enter his username and password and then login.  
-![Application for Google Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/GoogleLogin1.png)
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/GoogleLogin2.png)
+Web Application for Home Page:   
+Once the user login's into his account(either using username-password or FACEBOOK or GOOGLE+, he will be redirected to the home page which is basically a knowledge search page for the user to enter the text he wants to search and the results will be displayed on clicking the 'SEARCH' button. The knowledge search uses Google's Knowledge Graph Search API to display the list of all entities as matched and specified in the search key by the user. So if you enter Shahrukh Khan in the search box, it will display the Name, Decription and detailed description of the entities with name Shahrukh. In this case it is actor and film named shahrukh.  
 
-Web Application for Successful login by the user: If the user enters the correct credentials, he will login successfully.
-![Application for successful login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/SuccessfulLogin.png)
+![Wireframe for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/KnowledgeSearch.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/KnowledgeSearch1.png)
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/KnowledgeSearch2.png)
 
-Web Application for Failed login by the user: If the user does not enters the correct credentials, he will be redirected to the login page.
-![Application for unsuccessful login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/FailedLogin.png)
-
-Web Application for Local Storage of user details: This stores the user's name and password in the local storage of the browser.   
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/LocalStorage.png)
 
 Source code link:  
 https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/tree/master/LAB3/Source
