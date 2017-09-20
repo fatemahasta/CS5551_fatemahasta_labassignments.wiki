@@ -29,9 +29,11 @@ Wireframe for Home Page(Knowledge Search)
 Web Application for Login Page: Here the user will enter his username and password and then login if he is an existing user.  
 ![Application for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/AppLoginPage.png)
 
-Web Application for Register Page: Here the user will register himself if he already doesn't have an existing account. He enters different fields like name, email id etc and then sets a username and password for his account.    
+Web Application for Register Page:  
+Here the user will register himself if he already doesn't have an existing account. He enters different fields like name, email id etc and then sets a username and password for his account.    
 I have kept a minimum length for password which is 8 characters. If the length is less than 8 characters, it will display a message to the user to enter a password of minimum 8 characters.   
 There is also a feature to check for valid email address entry. If the user enters and invalid email address, it will prompt the user to enter a valid email address.
+
 ![Application for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/AppRegisterPage.png)
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/AppRegisterPage1.png)
 
