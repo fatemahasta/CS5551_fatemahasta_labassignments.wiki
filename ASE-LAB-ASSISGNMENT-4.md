@@ -39,9 +39,10 @@ There is also a feature to check for valid email address entry. If the user ente
 
 ![Password Length Verification](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/PasswordLengthVerification.png))
 
-![Email Address Verification](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/EmailAddressVerification.png))
+![Email Address Verification](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/EmailAddressVerification.png)
 
-![Login after registering](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/AppLoginPageAfterRegistering.png))
+Here the user will only be able to login if his username an passwords match with the one used while registering.
+![Login after registering](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/AppLoginPageAfterRegistering.png)
 
 Web Application for Login Using Google+:   
 Here the user will login using Google. He will first choose from existing accounts if he has one else he will create one. He will enter his username and password and then login.  
@@ -51,7 +52,7 @@ Here the user will login using Google. He will first choose from existing accoun
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/GoogleSignIn4.png)   
 
 Web Application for Home Page:   
-Once the user login's into his account(either using username-password or FACEBOOK or GOOGLE+, he will be redirected to the home page which is basically a knowledge search page for the user to enter the text he wants to search and the results will be displayed on clicking the 'SEARCH' button. The knowledge search uses Google's Knowledge Graph Search API to display the list of all entities as matched and specified in the search key by the user. So if you enter Shahrukh Khan in the search box, it will display the Name, Decription and detailed description of the entities with name Shahrukh. In this case it is actor and film named shahrukh.  
+Once the user login's into his account(either using username-password or GOOGLE+, he will be redirected to the home page which is basically a knowledge search page for the user to enter the text he wants to search and the results will be displayed on clicking the 'SEARCH' button. The knowledge search uses Google's Knowledge Graph Search API to display the list of all entities as matched and specified in the search key by the user. So if you enter Shahrukh Khan in the search box, it will display the Name, Decription and detailed description of the entities with name Shahrukh. In this case it is actor and film named shahrukh.  
 
 ![Wireframe for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/KnowledgeSearch.png)
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/KnowledgeSearch1.png)
