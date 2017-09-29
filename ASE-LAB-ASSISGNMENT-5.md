@@ -15,6 +15,7 @@ https://bestbuyapis.github.io/api-documentation/#user-guide
 **Web Applications:**    
 Web Application for Home Page: Here the user will have two options to choose from: Either he can select camera to click a photograph or he can use Gallery to upload a photograph from his phone gallery. Once he chooses this the photo will appear on the page.    
 ![Application for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB5/Documentation/HomePage.png)   
+![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB5/Documentation/Camera.png)
 
 Web Application for Item:  
 Here the name of the item will be displayed depending on the highest percentage prediction result.   
