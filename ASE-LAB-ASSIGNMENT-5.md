@@ -29,7 +29,7 @@ Once we click on the Identify Item button, all the different image names capture
 Web Application for StoreAddress:   
 Here the different locations where that item can be found so that the user can buy it, is displayed. It displayes the city and the address of that store.
 
-![Application for Addresses of stores](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB4/Documentation/StoreAddresses.png)
+![Application for Addresses of stores](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB5/Documentation/StoreAddresses.png)
 
 
 Source code link:  
