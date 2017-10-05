@@ -29,7 +29,7 @@ Here the user will register himself if he already doesn't have an existing accou
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB6/Documentation/Register3.png)     
 
 Web Application for Home Page:
-Here the user will only be able to login if his username and passwords match with the one used while registering. Here the current location of the user will be displayed on map. After displaying the current location it will display all the events happening in a place depending on the information entered by the user. Here events taking place in Kansas city are shown.
+Here the user will only be able to login if his username and passwords match with the one used while registering. Here the current location of the user will be displayed on map. After displaying the current location it will display all the events happening in a place depending on the information entered by the user. Here events taking place in Kansas city are shown. The event's name, address and description is displayed.   
 ![User's Current Location](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB6/Documentation/MyLocation.png)   
 ![Events](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB6/Documentation/Event1.png)   
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB6/Documentation/Event2.png)   
