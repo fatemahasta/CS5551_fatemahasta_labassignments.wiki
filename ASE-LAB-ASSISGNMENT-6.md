@@ -38,19 +38,34 @@ Test Cases:
 
 <table class="tg">
   <tr>
-    <th class="tg-yw4l"><b>Animals</b></th>
-    <th class="tg-yw4l"><b>Sports</b></th>
-    <th class="tg-yw4l"><b>Fruits</b></th>
+    <th class="tg-yw4l"><b>Sr. No</b></th>
+    <th class="tg-yw4l"><b>Test Case</b></th>
+    <th class="tg-yw4l"><b>Expected Outcome</b></th>
+    <th class="tg-yw4l"><b>Actual Outcome</b></th>
   </tr>
   <tr>
-    <td class="tg-yw4l">Cat</td>
-    <td class="tg-yw4l">Soccer</td>
-    <td class="tg-yw4l">Apple</td>
+    <td class="tg-yw4l">1</td>
+    <td class="tg-yw4l">Successful Login on entering username and password</td>
+    <td class="tg-yw4l">On clicking Login button it should successfully be redirected to home page</td>
+    <td class="tg-yw4l">Successful login</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
-    <td class="tg-yw4l">Basketball</td>
-    <td class="tg-yw4l">Orange</td>
+    <td class="tg-yw4l">2</td>
+    <td class="tg-yw4l">Email Validation</td>
+    <td class="tg-yw4l">Registration will be done only if the email address is valid</td>
+    <td class="tg-yw4l">Successful Registration</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">3</td>
+    <td class="tg-yw4l">Unsuccessful Login</td>
+    <td class="tg-yw4l">User should not be able to login if his credentials do not match </td>
+    <td class="tg-yw4l">Successful</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">4</td>
+    <td class="tg-yw4l">Home Page Validations</td>
+    <td class="tg-yw4l">Validations done at home page </td>
+    <td class="tg-yw4l">Successful</td>
   </tr>
 </table>   
 
