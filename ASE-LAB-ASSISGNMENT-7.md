@@ -52,7 +52,7 @@ Here the user will only be able to login if his username and passwords match wit
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB7/Documentation/AndroidHomePage.png)    
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB7/Documentation/AndroidHomePage1.png)  
 
-Analyze Performance through YSlow:
+Analyze Performance through YSlow: YSlow basically analyzes your webpages and provides details as to why is your application slow and gives suggestions on how to improve the performance of your web page. Here all the  3 pages that is Login, Register and Home pages are analyzed by YSlow.
 ![Performance for Login Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB7/Documentation/YSlowLogin.png)    
 ![Performance for Register Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB7/Documentation/YSlowRegister.png)  
 ![Performance for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB7/Documentation/YSlowHome.png)   
