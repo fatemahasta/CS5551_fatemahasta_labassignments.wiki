@@ -2,7 +2,7 @@ Name: Fatema Hasta
 Class id: 16  
 
 The Summary of the Lab Assignment 8 is:  
-1)Create a Private REST service that is Mashup of at least two public REST services suitable for your project..   
+1)Create a Private REST service that is Mashup of at least two public REST services suitable for your project.   
 2)Explain how the web service would be useful for your project in the wiki page.   
 
 I have used Clarifai API to identify the details of the image link entered by the user.   
