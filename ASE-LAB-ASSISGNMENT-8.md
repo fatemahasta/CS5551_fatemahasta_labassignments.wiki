@@ -26,7 +26,7 @@ Web Application for Register Page: Here the user will register himself if he alr
 Web Application for Home Page: Once the user login's into his account he will be redirected to the home page where the user has to enter the image link for which he wants identify.    
 Once the link is entered, the tags related to that image that is the objects captured in that image are displayed using Clarifai API. The tag with the highest probability is displayed  first and likewise goes in the descending order of probabilities.    
 Along with that the gender classification of the image is done by uClassify and it displays the probabilities of both gender's that is  Male and Female.       
-In the screenshot below, the image of a women is displayed and the tags related to that image is displayed. The highest probabale object identified by Clarifai is **women** and is displayed first. Then the gender probabilities of the image is displayed by uClassify giving the highest probability of **FEMALE-0.962583**.    
+In the screenshot below, the image of a women is displayed and the tags related to that image is displayed. The highest probabale object identified by Clarifai is **Women** and is displayed first. Then the gender probabilities of the image is displayed by uClassify giving the highest probability of **FEMALE-0.962583**.    
 
 ![Homepage](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB8/Documentation/Home.png)    
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB8/Documentation/Home1.png)    
