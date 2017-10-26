@@ -13,7 +13,7 @@ https://developers.google.com/youtube/v3/docs/videos/list
 
 **Web Applications:**    
 
-Web Application for Home Page: Here the 10 most trending Youtube videos will be displayed of the searched keyword entered by the user. A button is provided below each video to store the data into MongoDB. Once you click the button 'Save Video Details', the user will be able to Save the corresponding video in MLAB.
+Web Application for Home Page: Here the 10 most trending Youtube videos will be displayed of the searched keyword entered by the user. A button is provided below each video to store the data into MongoDB. Details like 'Title', 'Video ID', 'Channelid', Description etc is stored. Once you click the button 'Save Video Details', the user will be able to Save the corresponding video in MLAB.
 
 ![Application for Search Video](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB9/Documentation/Home.png)   
 
