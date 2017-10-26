@@ -13,7 +13,7 @@ https://developers.google.com/youtube/v3/docs/videos/list
 
 **Web Applications:**    
 
-Web Application for Home Page: Here the 10 most trending Youtube videos will be displayed of the searched keyword entered by the user. A button is provided below each video to store the data into MongoDB. Once you click the button 'Save Video', the user will be able to Save the corresponding video in MLAB.
+Web Application for Home Page: Here the 10 most trending Youtube videos will be displayed of the searched keyword entered by the user. A button is provided below each video to store the data into MongoDB. Once you click the button 'Save Video Details', the user will be able to Save the corresponding video in MLAB.
 
 ![Application for Search Video](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB9/Documentation/Home.png)   
 
@@ -21,12 +21,12 @@ Web Application for Home Page: Here the 10 most trending Youtube videos will be 
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB9/Documentation/StoreVideo1.png)
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB9/Documentation/StoreVideo2.png)    
 
-Web Application for Deleting video: Each video once saved, is shown in the web page as 'Saved Videos'. Each video has a button called 'Delete Video'. If the user clicks on that, the corresponding video is deleted from the application as well as from MLAB.   
+Web Application for Deleting video: Each video once saved, is shown in the web page as 'Saved Videos'. Each video has a button called 'Delete Record'. If the user clicks on that, the corresponding video is deleted from the application as well as from MLAB.   
 ![Application for Deleting Video](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB9/Documentation/DeleteVideo.png)
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB9/Documentation/DeleteVideo1.png)
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB9/Documentation/DeleteVideo2.png)     
 
-Web Application for Updating video: Each video once saved, is shown in the web page as 'Saved Videos'. Each video has a button called 'Edit Video'. If the user clicks on that, the corresponding video details allow the user to edit the Video Title, Video URL and Channel Title. Once edited, this data is stored in the application as well as in MLAB.   
+Web Application for Updating video: Each video once saved, is shown in the web page as 'Saved Videos'. Each video has a button called 'Edit Details'. If the user clicks on that, the corresponding video details allow the user to edit the Video Title, Video URL and Channel Title. Once edited, this data is stored in the application as well as in MLAB.   
 ![Application for Updating Video](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB9/Documentation/EditVideo.png)
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB9/Documentation/EditVideo1.png)
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB9/Documentation/EditVideo2.png)
