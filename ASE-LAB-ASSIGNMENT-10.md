@@ -22,7 +22,7 @@ Similarly if you enter Rani it gives you two results: Rani of Jhansi and Rani Mu
 ![Application for Knowledge Search](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/second.png)
 ![Application for Knowledge Search](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/third.png)
 ![Application for Knowledge Search](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/Fourth.png)
-![Application for Knowledge Search](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/Fifth.png)
+![Application for Knowledge Search](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/fifth.png)
 
   
 **Heroku Deployment:**   
