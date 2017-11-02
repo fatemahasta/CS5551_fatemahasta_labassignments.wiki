@@ -27,7 +27,7 @@ Similarly if you enter Rani it gives you two results: Rani of Jhansi and Rani Mu
   
 **Heroku Deployment:**   
 
-I have deployes the Lab 9 assignment on HEROKU cloud. The application gives the 10 most trending Youtube videos will be displayed of the searched keyword entered by the user. A button is provided below each video to store the data into MongoDB. Details like 'Title', 'Video ID', 'Channelid', Description etc is stored. Once you click the button 'Save Video Details', the user will be able to Save the corresponding video in MLAB.
+I have deployed the Lab 9 assignment on HEROKU cloud. The application gives the 10 most trending Youtube videos and will be displayed depending on the searched keyword entered by the user. A button is provided below each video to store the data into MongoDB. Details like 'Title', 'Video ID', 'Channelid', Description etc is stored. Once you click the button 'Save Video Details', the user will be able to Save the corresponding video in MLAB.
 
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/Heroku1.png)
 
