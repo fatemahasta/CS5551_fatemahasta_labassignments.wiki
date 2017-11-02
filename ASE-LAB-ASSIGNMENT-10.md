@@ -3,7 +3,7 @@ Class id: 16
 
 The Summary of the Lab Assignment 10 is:  
 1) Create a REST application and deploy it on smart watch emulator.    
-2)Create a NodeJS mash up application and deploy on any of the available public cloud platforms like Heroku, AWS, Google Cloud Platform or Microsoft Azure also share the link in the wiki page.       
+2) Create a NodeJS mash up application and deploy on any of the available public cloud platforms like Heroku, AWS, Google Cloud Platform or Microsoft Azure also share the link in the wiki page.       
 
 I have used Google's Knowledge Graph Search API to display the list of all entities as matched and specified in the search key by the user.   
 https://developers.google.com/knowledge-graph/   
