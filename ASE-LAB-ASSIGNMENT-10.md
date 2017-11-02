@@ -34,6 +34,8 @@ I have deployed the Lab 9 assignment on HEROKU cloud. The application gives the 
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/heroku1.png)
 
 
+Videos are always read from the database everytime a store, update or delete is done to the application.     
+
 ![Application for Search Video](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/ReadVideos1.png)   
 
 ![Application for Storing Video](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/SaveVideo.png)
