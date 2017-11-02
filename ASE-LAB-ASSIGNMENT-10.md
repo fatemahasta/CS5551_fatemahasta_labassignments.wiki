@@ -34,9 +34,11 @@ I have deployed the Lab 9 assignment on HEROKU cloud. The application gives the 
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/heroku1.png)
 
 
-Videos are always read from the database everytime a store, update or delete is done to the application.     
+Web Application for Reading a video: Videos are always read from the database everytime a store, update or delete is done to the application.     
 
 ![Application for Search Video](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/ReadVideos1.png)   
+
+Web Application for Storing video: A button is provided below each video to store the data into MongoDB. Details like 'Title', 'Video ID', 'Channelid', Description etc is stored. Once you click the button 'Save Video Details', the user will be able to Save the corresponding video in MLAB.    
 
 ![Application for Storing Video](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/SaveVideo.png)
 ![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB10/Documentation/SaveVideo1.png)
